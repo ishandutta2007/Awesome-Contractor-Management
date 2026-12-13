@@ -1,27 +1,37 @@
-# Awesome-Contractor-Management
-# Awesome-Contractor-Management
+![Awesome Contractor Management Banner](assets/banner.svg)
 
-## Top Contractor Management Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Contractor-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Contractor-Management?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Contractor-Management/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Global Contractor Onboarding, Compliance & Self-Hosted Workforce Platforms*  
+# 🚀 Awesome Contractor Management
+
+**Curated List of Global Contractor Management SaaS Platforms & Open-Source Contingent Workforce Software**  
+*Focused on Global Contractor Onboarding, 1099 & Misclassification Compliance, Contractor of Record (COR), Invoice Auditing & Self-Hosted Workforce Platforms*  
 **Last updated: March 2026**
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Contractor Management**. These tools help organizations hire, onboard, pay, and stay compliant with independent contractors across the globe—covering everything from full-service Contractor of Record platforms that assume misclassification liability to open-source systems that manage contracts, timesheets, and invoice auditing on your own infrastructure.
+This repository tracks the leading **SaaS platforms** and **open-source GitHub projects** for **Contractor Management** and **Contingent Workforce Operations**. These tools help organizations hire, onboard, pay, and stay compliant with independent contractors globally—covering everything from full-service Contractor of Record (COR) platforms that assume misclassification liability to self-hosted open-source systems for time tracking, contract extraction, and three-way invoice auditing.
 
-**Examples** include Deel, Remote, Rippling, Gusto, Papaya Global, and WorkLedger AI (the category leaders).
+Contributions welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites.
 
-**Open-source emphasis**: This section highlights every major active project for self-hosted contractor management, open-source contingent workforce platforms, and community-driven compliance tooling—ideal for organizations seeking to avoid per-contractor monthly fees that compound across a global workforce. The open-source landscape is genuinely nascent but functional: **WorkLedger AI** provides a complete contingent workforce platform with contract extraction and three-way invoice auditing , while **FreelanceFlow** offers a freelance business management foundation with client and deal tracking .
+## 📑 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [💼 SaaS/Hosted Platforms](#-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
-Contributions welcome! Open an PR to add/update entries. Keep descriptions factual and link to official sites.
+## 📊 Sector Overview & Market Dynamics
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-products)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+The global **contractor management and compliance software market** is valued at approximately **$2.15 billion to $3.6 billion+ in 2026** (expanding at a ~12%–16% CAGR), driven by remote contingent workforces, cross-border payouts, and stricter worker classification regulations. The sector is **moderately fragmented** across vertical niches and SMB tooling, though **enterprise consolidation** is accelerating as well-funded global payroll and AI-compliance leaders (such as Deel and Rippling) capture multi-country budgets.
 
-## SaaS/Hosted Platforms
+## 💼 SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier / Trial Limits | Valuation / Revenue |
 | :--- | :--- | :--- | :--- | :--- |
@@ -32,35 +42,52 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 | **[Remote](https://remote.com/)** | Global contractor and EOR platform with tiered compliance coverage, localized SOWs, and up to $100K–uncapped misclassification indemnity. | Contractor Management: **$29/contractor/mo** (or $44/mo); Plus: **$99/contractor/mo** (or $151/mo); COR from **$497/contractor/mo** | **30-day free trial** for Contractor Management (full feature access, activates upon first contractor invite). | **$3.0B valuation** ($300M+ ARR) |
 | **[Oyster](https://www.oysterhr.com/)** | Global HR and EOR platform with automated contractor agreements in 180+ countries, 120+ currencies, and optional Oyster Shell misclassification protection. | Global Contractors: **$29/contractor/mo**; EOR from **$599/employee/mo** | **30-day free trial** for Global Contractors (full access to contracts, invoicing, and compliance tools). | **$1.2B valuation** (~$96M–$115M est. ARR) |
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
-- **[WorkLedger AI](https://github.com/rohithprem18/Workledger-AI)**  
-  **The most complete open-source contingent workforce management platform.** **MIT licensed**, Express/PostgreSQL/React 19 . **Contract intelligence** with **citation-verified extraction**: rates, billing terms, milestones, and dates extracted with supporting quotes checked verbatim against the source document—a model that invents a plausible sentence fails verification, and unverified attributes reach the reviewer visibly flagged . **Human validation required**: nothing extracted is applied automatically; every attribute must be accepted, corrected, or rejected . **Three-way invoice auditing**: reconciles **Contract (authorized rates) + Approved Work (timesheets/milestones) + Invoice (line items)** with seven versioned rules as pure functions, producing typed findings with expected value, actual value, and signed delta—any `BLOCKER` refuses approval . **Eight modules**: Access Control (table-driven RBAC), Workforce, Clients & Contracts, Contract Intelligence, Allocation (skill-matched with row locking), Time Tracking (overlap detection, submit→approve→immutable), Milestones, and Billing & Audit . **Six roles**: Platform Admin, HR Manager, Manager, Finance Manager, Auditor, Employee . **Runs without AI**: pattern engine alone works with `AI_ENABLED=false` . **Best for organizations wanting a self-hosted platform** that treats contract compliance and invoice accuracy as deterministic problems, not AI guesswork.
+Sorted by GitHub star count (descending):
 
-- **[FreelanceFlow](https://github.com/DITreneris/freelanceflow)**  
-  **Open-source freelance business management system.** **MIT licensed**, FastAPI/SQLModel/Python 3.11+ with Alpine.js/HTMX/Tailwind . **Client management** with CRUD operations . **Deal management** with Kanban pipeline board . **Analytics dashboard** with predictive capabilities: sales forecasting, client churn risk analysis, deal outcome predictions, and sales velocity metrics . **Role-based access control** for team members . **Email notifications** and **data export** (PDF, CSV, Excel) . **Google OAuth2 with JWT tokens** . SQLite for development, PostgreSQL for production . **Best for freelancers and small agencies** wanting a self-hosted foundation for client and deal management—not a full contractor compliance platform, but a practical starting point for the freelance side of contractor management.
+- **[Solidtime](https://github.com/solidtime-io/solidtime)** [![GitHub Stars](https://img.shields.io/github/stars/solidtime-io/solidtime?style=social&color=white)](https://github.com/solidtime-io/solidtime/stargazers)  
+  **Modern open-source time tracker for freelancers and contractors.** Built with **PHP (Laravel) and Vue.js**, featuring billable rates, project/client tracking, and a clean self-hosted UI.
 
-### Additional Strong Open-Source Options
+- **[Ever Gauzy](https://github.com/ever-co/gauzy)** [![GitHub Stars](https://img.shields.io/github/stars/ever-co/gauzy?style=social&color=white)](https://github.com/ever-co/gauzy/stargazers)  
+  **Open Business Management Platform (ERP/CRM/HRM).** Built with **TypeScript, NestJS, and Angular/React**, offering deep modules for time tracking, client invoicing, expense tracking, and contractor/employee payroll.
 
-- **Workledger-AI's pattern engine** — **Runs without any AI API key**—the contract extraction falls back to a pattern matcher whose citations are correct by construction, and the auditor is unaffected. **Best for privacy-conscious organizations** that want contract extraction without sending documents to an LLM provider [citation:11].
-- **Community contractor timesheet and invoicing tools** — Various lightweight projects exist on GitHub for timesheet tracking and invoice generation, but none offer the compliance depth of WorkLedger AI or the global payment rails of commercial platforms.
+- **[Kimai](https://github.com/kimai/kimai)** [![GitHub Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+  **Battle-tested open-source time-tracking and invoicing suite.** Built with **PHP (Symfony)**, supporting multi-user tracking, client accounts, hourly rates, expense tracking, and customizable invoice templates.
 
-**Frameworks for building custom systems**: Choose **WorkLedger AI** for a self-hosted contingent workforce platform with citation-verified contract extraction and deterministic invoice auditing , or **FreelanceFlow** for a freelance business management foundation. For global payments and Contractor of Record liability transfer, commercial platforms (Deel, Remote, Papaya) remain necessary—no open-source project provides global payment rails or misclassification indemnity.
+- **[TimeTracker](https://github.com/DRYTRIX/TimeTracker)** [![GitHub Stars](https://img.shields.io/github/stars/DRYTRIX/TimeTracker?style=social&color=white)](https://github.com/DRYTRIX/TimeTracker/stargazers)  
+  **Docker-ready self-hosted time tracker and invoicing tool.** Includes project budgeting, client management, PDF invoicing, and **Peppol / EN 16931 e-invoicing** for EU compliance.
 
-## How to Contribute
+- **[Titra](https://github.com/titraio/titra)** [![GitHub Stars](https://img.shields.io/github/stars/titraio/titra?style=social&color=white)](https://github.com/titraio/titra/stargazers)  
+  **Lightweight project time-tracking tool for freelancers and small teams.** Built with **Node.js, Meteor.js, and MongoDB** to log hours against specific clients and tasks.
+
+- **[WorkLedger AI](https://github.com/rohithprem18/Workledger-AI)** [![GitHub Stars](https://img.shields.io/github/stars/rohithprem18/Workledger-AI?style=social&color=white)](https://github.com/rohithprem18/Workledger-AI/stargazers)  
+  **MIT-licensed contingent workforce management platform.** Built with **Express, PostgreSQL, and React 19**, featuring citation-verified contract extraction, human-in-the-loop validation, and deterministic three-way invoice auditing (Contract + Approved Work + Invoice). Runs with or without AI (`AI_ENABLED=false`).
+
+- **[FreelanceFlow](https://github.com/DITreneris/freelanceflow)** [![GitHub Stars](https://img.shields.io/github/stars/DITreneris/freelanceflow?style=social&color=white)](https://github.com/DITreneris/freelanceflow/stargazers)  
+  **MIT-licensed freelance business management system.** Built with **FastAPI, SQLModel, and Alpine.js/HTMX/Tailwind**, offering client CRUD, Kanban deal pipelines, analytics, RBAC, and PDF/CSV/Excel exports.
+
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-4. Submit PR with a short explanation.
+4. Submit a PR with a short explanation.
 
-Star the repo if you find it useful!
-
-## Disclaimer
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - Contractor management platforms handle sensitive worker PII including tax IDs, bank details, and immigration documents; enforce encryption at rest and in transit, role-based access, and compliance with local labor and data protection regulations. **Misclassification of employees as contractors carries severe legal and financial penalties.**
-- **Pricing in this category is per-contractor and compounds across global workforces.** **Deel charges $49 per contractor/month** for self-managed compliance and **$325 for Contractor of Record** with liability transfer . **Remote's tiered structure** explicitly prices risk: $44 for self-managed, $151 for $100K indemnity, $497 for uncapped COR . **Rippling starts at $8 per user/month** for the platform plus **$20 for Global Contractors**—the platform fee applies even when you're not paying contractors . **Gusto's Contractor Only plan** is the most accessible at **$35/month + $6 per contractor** for domestic, with **no per-contractor fee for global payments** . **Papaya's $5 contractor solution** is the lowest per-contractor entry point but excludes liability coverage . **Open-source options are genuinely nascent**: WorkLedger AI provides contract extraction and invoice auditing but **no payment rails or global compliance coverage** ; FreelanceFlow is a freelance management foundation, not a contractor compliance platform . **Validate whether you need global payments and liability transfer (Deel, Remote, Papaya) or self-hosted contract and invoice management (WorkLedger AI)** before committing.
+- **Open-source options** provide self-hosted time tracking, invoicing, and contract/invoice auditing, but **do not include global payment rails or misclassification indemnity**—for those, commercial COR platforms (Deel, Remote, Papaya Global) remain necessary.
+
+## ⭐ Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Contractor-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Contractor-Management&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for checking out **Awesome Contractor Management**! If you found this curated list helpful, please consider **starring**, **forking**, and **sharing** this repository with your network.
+
+<a href="https://github.com/sponsors/ishandutta2007"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Sponsor%20on%20GitHub-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white" alt="Sponsor on GitHub" /></a>
 
 ---
 
