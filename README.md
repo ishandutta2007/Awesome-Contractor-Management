@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Contractor-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Contractor-Management?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Contractor-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Contractor-Management?style=flat-square&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Contractor-Management/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -44,27 +44,27 @@ The global **contractor management and compliance software market** is valued at
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[Solidtime](https://github.com/solidtime-io/solidtime)** [![GitHub Stars](https://img.shields.io/github/stars/solidtime-io/solidtime?style=social&color=white)](https://github.com/solidtime-io/solidtime/stargazers)  
+- **[Solidtime](https://github.com/solidtime-io/solidtime)** [![GitHub_Stars](https://img.shields.io/github/stars/solidtime-io/solidtime?style=social&color=white)](https://github.com/solidtime-io/solidtime/stargazers)  
   **Modern open-source time tracker for freelancers and contractors.** Built with **PHP (Laravel) and Vue.js**, featuring billable rates, project/client tracking, and a clean self-hosted UI.
 
-- **[Ever Gauzy](https://github.com/ever-co/gauzy)** [![GitHub Stars](https://img.shields.io/github/stars/ever-co/gauzy?style=social&color=white)](https://github.com/ever-co/gauzy/stargazers)  
+- **[Ever Gauzy](https://github.com/ever-co/gauzy)** [![GitHub_Stars](https://img.shields.io/github/stars/ever-co/gauzy?style=social&color=white)](https://github.com/ever-co/gauzy/stargazers)  
   **Open Business Management Platform (ERP/CRM/HRM).** Built with **TypeScript, NestJS, and Angular/React**, offering deep modules for time tracking, client invoicing, expense tracking, and contractor/employee payroll.
 
-- **[Kimai](https://github.com/kimai/kimai)** [![GitHub Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+- **[Kimai](https://github.com/kimai/kimai)** [![GitHub_Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
   **Battle-tested open-source time-tracking and invoicing suite.** Built with **PHP (Symfony)**, supporting multi-user tracking, client accounts, hourly rates, expense tracking, and customizable invoice templates.
 
-- **[TimeTracker](https://github.com/DRYTRIX/TimeTracker)** [![GitHub Stars](https://img.shields.io/github/stars/DRYTRIX/TimeTracker?style=social&color=white)](https://github.com/DRYTRIX/TimeTracker/stargazers)  
+- **[TimeTracker](https://github.com/DRYTRIX/TimeTracker)** [![GitHub_Stars](https://img.shields.io/github/stars/DRYTRIX/TimeTracker?style=social&color=white)](https://github.com/DRYTRIX/TimeTracker/stargazers)  
   **Docker-ready self-hosted time tracker and invoicing tool.** Includes project budgeting, client management, PDF invoicing, and **Peppol / EN 16931 e-invoicing** for EU compliance.
 
-- **[Titra](https://github.com/titraio/titra)** [![GitHub Stars](https://img.shields.io/github/stars/titraio/titra?style=social&color=white)](https://github.com/titraio/titra/stargazers)  
+- **[Titra](https://github.com/titraio/titra)** [![GitHub_Stars](https://img.shields.io/github/stars/titraio/titra?style=social&color=white)](https://github.com/titraio/titra/stargazers)  
   **Lightweight project time-tracking tool for freelancers and small teams.** Built with **Node.js, Meteor.js, and MongoDB** to log hours against specific clients and tasks.
 
-- **[WorkLedger AI](https://github.com/rohithprem18/Workledger-AI)** [![GitHub Stars](https://img.shields.io/github/stars/rohithprem18/Workledger-AI?style=social&color=white)](https://github.com/rohithprem18/Workledger-AI/stargazers)  
+- **[WorkLedger AI](https://github.com/rohithprem18/Workledger-AI)** [![GitHub_Stars](https://img.shields.io/github/stars/rohithprem18/Workledger-AI?style=social&color=white)](https://github.com/rohithprem18/Workledger-AI/stargazers)  
   **MIT-licensed contingent workforce management platform.** Built with **Express, PostgreSQL, and React 19**, featuring citation-verified contract extraction, human-in-the-loop validation, and deterministic three-way invoice auditing (Contract + Approved Work + Invoice). Runs with or without AI (`AI_ENABLED=false`).
 
-- **[FreelanceFlow](https://github.com/DITreneris/freelanceflow)** [![GitHub Stars](https://img.shields.io/github/stars/DITreneris/freelanceflow?style=social&color=white)](https://github.com/DITreneris/freelanceflow/stargazers)  
+- **[FreelanceFlow](https://github.com/DITreneris/freelanceflow)** [![GitHub_Stars](https://img.shields.io/github/stars/DITreneris/freelanceflow?style=social&color=white)](https://github.com/DITreneris/freelanceflow/stargazers)  
   **MIT-licensed freelance business management system.** Built with **FastAPI, SQLModel, and Alpine.js/HTMX/Tailwind**, offering client CRUD, Kanban deal pipelines, analytics, RBAC, and PDF/CSV/Excel exports.
 
 ## 🤝 How to Contribute
