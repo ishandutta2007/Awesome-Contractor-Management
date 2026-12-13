@@ -23,23 +23,14 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 
 ## SaaS/Hosted Platforms
 
-- **[Deel](https://www.deel.com/)**  
-  **The most comprehensive global contractor management platform.** **Hire contractors: $49 per contractor per month**; **Contractor of Record: $325 per contractor per month** (Deel assumes misclassification liability) . **Payments in 120+ currencies across 200+ countries** with 8+ payment methods including bank transfer, Wise, PayPal, and Payoneer . **AI-powered misclassification checks** and localized contracts for 150+ countries . Best for companies hiring globally who want compliance guardrails and the option to shift liability.
-
-- **[Remote](https://remote.com/)**  
-  **Transparent pricing with tiered compliance coverage.** **Contractor Management: $44 per contractor/month** (you manage the relationship) . **Contractor Management Plus: $151 per contractor/month** adds **$100,000 indemnity per contractor** for penalties . **Contractor of Record: from $497 per contractor/month** with uncapped indemnity and Remote holds the contract . **No setup or onboarding fees**; platform included at no extra cost . Best for companies wanting explicit choice over how much risk to retain versus transfer.
-
-- **[Rippling](https://www.rippling.com/)**  
-  **Unified HR and IT platform with global contractor payments.** **Starting at $8 per month per user** for the core platform; **Global Contractors from $20 per month** for hiring and paying in 185+ countries . Locally compliant contractor agreements and payment in local currency. Best for companies wanting to consolidate HR, IT, and contractor management in one system.
-
-- **[Gusto](https://gusto.com/)**  
-  **Contractor-only plan with domestic and global payments.** **Contractor Only: $35/month + $6/mo per contractor** (limited-time $0/month base for first 6 months) . **Global contractor payments in 120+ countries with no monthly per-contractor fee**—only a service and FX fee per payment . **Form 1099 creation and filing** included . Best for US-based businesses paying domestic and international contractors who want simple, predictable pricing.
-
-- **[Papaya Global](https://www.papaya.com/)**  
-  **Workforce and payments platform with tiered contractor options.** **Contractor solution: from $5 per contractor per month** (onboarding, invoice-to-pay automation, contractor wallets—no EOR service) . **Contractor of Record: from $199 per contractor per month** with contracts, payments, and liability coverage . EOR from $499 per employee/month . **Own licensed payments service** and 23 integrations including BambooHR and HiBob . Best for companies wanting a low-cost contractor tool or full COR coverage.
-
-- **[Oyster](https://www.oysterhr.com/)**  
-  **Global HR platform with a contractor tier.** **Contractor: $29 per contractor/month** (hire, pay, and manage) . EOR starts at $699 per employee/month . **30 days free** on contractor plan . Best for companies wanting a low per-contractor entry point with EOR available as they scale.
+| Platform | Description | Pricing | Free Tier / Trial Limits | Valuation / Revenue |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Deel](https://www.deel.com/)** | Comprehensive global contractor management & COR platform with payments in 120+ currencies across 200+ countries, AI misclassification checks, and localized contracts for 150+ countries. | Contractor Management: **$49/contractor/mo**; Contractor of Record: **$325/contractor/mo** | **Free forever HRIS** for up to 200 people (org charts, time off, basic records); no free trial for paid contractor/payroll tiers. | **$17.3B valuation** ($1.4B+ ARR) |
+| **[Rippling](https://www.rippling.com/)** | Unified HR, IT, and finance platform with global contractor payments in 185+ countries, locally compliant agreements, and local currency payouts. | Core platform from **$8/user/mo** (+ ~$35–$40/mo base); Global Contractors from **$20/contractor/mo** | No blanket free trial; **up to 6 months free** on select products for qualified venture/accelerator-backed US startups. | **$16.8B valuation** ($1B+ ARR) |
+| **[Gusto](https://gusto.com/)** | Domestic and global payroll/contractor platform supporting payments in 120+ countries, Form 1099 creation/filing, and automated compliance. | Simple plan: **$49/mo base + $6/person/mo** (legacy Contractor Only: $35/mo + $6/contractor) | **Free account setup & exploration** with no billing until first payroll run; no traditional time-limited free trial. | **$9.3B valuation** ($1B+ ARR) |
+| **[Papaya Global](https://www.papaya.com/)** | Enterprise workforce and payments platform with own licensed payments service, invoice-to-pay automation, and 23+ HRIS integrations. | Contractor Management from **$5/contractor/mo**; Contractor of Record from **$199/contractor/mo** | **No free tier or free trial** (requires demo and custom enterprise onboarding). | **$3.7B valuation** ($100M+ revenue) |
+| **[Remote](https://remote.com/)** | Global contractor and EOR platform with tiered compliance coverage, localized SOWs, and up to $100K–uncapped misclassification indemnity. | Contractor Management: **$29/contractor/mo** (or $44/mo); Plus: **$99/contractor/mo** (or $151/mo); COR from **$497/contractor/mo** | **30-day free trial** for Contractor Management (full feature access, activates upon first contractor invite). | **$3.0B valuation** ($300M+ ARR) |
+| **[Oyster](https://www.oysterhr.com/)** | Global HR and EOR platform with automated contractor agreements in 180+ countries, 120+ currencies, and optional Oyster Shell misclassification protection. | Global Contractors: **$29/contractor/mo**; EOR from **$599/employee/mo** | **30-day free trial** for Global Contractors (full access to contracts, invoicing, and compliance tools). | **$1.2B valuation** (~$96M–$115M est. ARR) |
 
 ## Open-Source GitHub Projects
 
