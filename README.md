@@ -1,7 +1,7 @@
 # Awesome-Contractor-Management
 # Awesome-Contractor-Management
 
-# Top Contractor Management Ecosystem
+## Top Contractor Management Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Global Contractor Onboarding, Compliance & Self-Hosted Workforce Platforms*  
